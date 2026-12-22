@@ -1,0 +1,7 @@
+# ブログは https://harapeko.dev へ移転した。ここは古い住所からの転送だけをする。
+# Hugo は動かさず、tensou/site をそのまま置く。
+# base を分けているのは、直下の runtime.txt (Python 3.7) などを読ませないため。
+[build]
+  base = "tensou"
+  publish = "site"
+  command = "ls -l site"
