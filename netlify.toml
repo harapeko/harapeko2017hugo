@@ -3,5 +3,6 @@
 # base を分けているのは、直下の runtime.txt (Python 3.7) などを読ませないため。
 [build]
   base = "tensou"
-  publish = "site"
+  # このサイトは古い設定 (baseRelDir: false) なので、publish は base からではなくリポジトリの直下から数える
+  publish = "tensou/site"
   command = "ls -l site"
